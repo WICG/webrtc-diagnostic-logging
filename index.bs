@@ -84,7 +84,7 @@ dictionary RTCDiagnosticLoggingOptions {
 
 ## Internal slots ## {#internal-slots}
 
-Let the the [=relevant global object=] have an
+Let the [=relevant global object=] have an
 <dfn>[[RTCDiagnosticLoggingSessionId]]</dfn> internal slot, initialized to
 <code>null</code>.
 
